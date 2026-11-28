@@ -1,0 +1,23 @@
+# AutoList — React Edition
+
+> AutoList is an open-source React + TypeScript web app that turns one set of car details into polished, ready-to-paste used car listings for Facebook Marketplace, Craigslist, Kijiji, AutoTrader.ca and Cars.com, in English, Simplified Chinese and French. It calls Anthropic's Claude (Messages API) from the browser to write a title and body tailored to each marketplace, and keeps all data in the browser's local storage.
+
+- What it is: an AI car listing generator for private sellers in North America
+- Stack: React 19, TypeScript, Vite, Anthropic Messages API (default model claude-sonnet-4-6), CSS variables (black and white glassmorphism design)
+- Configuration: VITE_ANTHROPIC_API_KEY (required), VITE_ANTHROPIC_BASE_URL and VITE_ANTHROPIC_MODEL (optional)
+- Run locally: npm install, then npm run dev
+- License: MIT
+
+## Docs
+- [README](https://github.com/SimonSaysGiveMeSmile/autolist-react/blob/master/README.md): features, setup, environment variables and project structure
+- [App](https://github.com/SimonSaysGiveMeSmile/autolist-react/blob/master/src/App.tsx): main application
+- [Anthropic API client](https://github.com/SimonSaysGiveMeSmile/autolist-react/blob/master/src/services/api.ts): sends the request and parses the listings
+- [Prompt](https://github.com/SimonSaysGiveMeSmile/autolist-react/blob/master/src/lib/prompt.ts): system and user prompts
+- [Marketplaces](https://github.com/SimonSaysGiveMeSmile/autolist-react/blob/master/src/lib/platforms.ts): supported sites, post URLs and style hints
+
+## Optional
+- [Translations](https://github.com/SimonSaysGiveMeSmile/autolist-react/blob/master/src/lib/i18n.ts): UI strings in English, Chinese and French
+- [Local storage](https://github.com/SimonSaysGiveMeSmile/autolist-react/blob/master/src/lib/storage.ts): what is saved in the browser
+- [Types](https://github.com/SimonSaysGiveMeSmile/autolist-react/blob/master/src/lib/types.ts): car details and result types
+- [Changelog](https://github.com/SimonSaysGiveMeSmile/autolist-react/blob/master/CHANGELOG.md)
+- [License](https://github.com/SimonSaysGiveMeSmile/autolist-react/blob/master/LICENSE)
